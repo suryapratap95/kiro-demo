@@ -1,0 +1,11 @@
+# Chat model
+langchain>=0.3.0
+langchain-openai>=0.3.0
+langchain-chroma>=1.1.0
+langchain-community>=0.3.0
+chromadb>=0.6.0
+openai>=1.0.0
+
+# Local embeddings (no API key needed)
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0

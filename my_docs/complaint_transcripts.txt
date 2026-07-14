@@ -1,0 +1,93 @@
+HORIZON NATIONAL BANK
+CUSTOMER COMPLAINT TRANSCRIPTS — CONTACT CENTER LOG EXTRACT
+Classification: Internal — Contains Customer Interaction Data (Anonymized for Demo Purposes)
+
+===============================================================
+TRANSCRIPT ID: CMP-2026-10432
+DATE: 03-Jun-2026 | CHANNEL: Phone | AGENT ID: AG-2291 | REGION: North
+CATEGORY: Credit Card Billing Dispute
+===============================================================
+Customer: Hi, I'm calling about my Platinum Credit Card statement. I see a late payment charge of INR 750 but I'm sure I paid before the due date.
+Agent: I understand your concern, let me pull up your account. Can you confirm the last four digits of your card?
+Customer: 4471.
+Agent: Thank you. I can see your payment of INR 12,000 was credited on the 18th, but your due date was the 15th, which is why the late fee was applied.
+Customer: But I made the payment through NEFT and my bank statement shows the transaction was initiated on the 14th.
+Agent: I see, that could be a case of transaction settlement delay. NEFT payments to credit cards typically take 1-2 business days to reflect. Let me raise a dispute ticket for this and it will be reviewed by our billing team within 5 working days.
+Customer: Okay, please make sure the late fee is reversed if it was actually initiated on time.
+Agent: Understood, I've logged this as Dispute Reference DR-88213. You will receive an SMS update once resolved. Is there anything else I can help with?
+Customer: No, that's all, thank you.
+RESOLUTION STATUS: Escalated to Billing Team | SLA: 5 working days
+
+===============================================================
+TRANSCRIPT ID: CMP-2026-10517
+DATE: 07-Jun-2026 | CHANNEL: Chat | AGENT ID: AG-1854 | REGION: West
+CATEGORY: Home Loan Disbursement Delay
+===============================================================
+Customer: My home loan was approved 3 weeks ago but the disbursement still hasn't happened. The builder is asking for the payment.
+Agent: I'm sorry for the delay. Let me check your loan application status. Could you share your application reference number?
+Customer: HL-APP-556231.
+Agent: Thank you. I see the sanction letter was issued on 15-May, but the disbursement is pending because the final registered sale deed copy has not yet been uploaded by your branch.
+Customer: I submitted that document in person at the branch two weeks back!
+Agent: I understand the frustration. It looks like there may have been a document handling gap at the branch. I'm escalating this immediately to the Regional Operations Head with high priority, since this is impacting your builder payment timeline.
+Customer: Please expedite, this is very urgent.
+Agent: Noted as urgent. You will get a callback from the branch operations team within 24 hours with an update on disbursement.
+RESOLUTION STATUS: Escalated to Regional Operations | SLA: 24 hours (urgent)
+
+===============================================================
+TRANSCRIPT ID: CMP-2026-10603
+DATE: 10-Jun-2026 | CHANNEL: Phone | AGENT ID: AG-2007 | REGION: South
+CATEGORY: Mis-selling Complaint — Insurance Bundled with Loan
+===============================================================
+Customer: When I took my personal loan, I was told the insurance was compulsory, but now I realize it was optional and I was charged INR 8,500 for it without clear consent.
+Agent: I apologize for the inconvenience. Bundled insurance on personal loans is indeed optional as per our product policy, and customers must provide explicit consent. Let me check the recorded consent for your application.
+Customer: I never gave any recording consent, it was done in the branch verbally.
+Agent: I understand. Since this pertains to potential mis-selling, I will register this as a formal complaint with our Grievance Redressal Cell rather than a standard service request, as it needs to go through the mis-selling review process.
+Customer: How long will that take, and can I get a refund?
+Agent: The Grievance Redressal Cell will investigate within 7 working days as per RBI's Banking Ombudsman guidelines, and if mis-selling is confirmed, the premium will be refunded along with applicable interest.
+Customer: Alright, please send me the complaint reference by email.
+Agent: I've registered this as Grievance Reference GRC-40217 and the confirmation email has been sent.
+RESOLUTION STATUS: Escalated to Grievance Redressal Cell | SLA: 7 working days
+
+===============================================================
+TRANSCRIPT ID: CMP-2026-10689
+DATE: 14-Jun-2026 | CHANNEL: Email | AGENT ID: AG-1122 | REGION: East
+CATEGORY: KYC / Account Freeze
+===============================================================
+Customer: My savings account has been restricted to credit-only transactions. I was not informed about any KYC update requirement.
+Agent: Thank you for reaching out. I've reviewed your account and see that Re-KYC notifications were sent via SMS and email on 3 different dates in April and May, but the update was not completed within the stipulated window, resulting in a partial freeze as per RBI guidelines.
+Customer: I never received any SMS, my registered number may be outdated.
+Agent: That would explain it. I recommend visiting your home branch with a valid OVD and PAN card to complete your Re-KYC and update your mobile number simultaneously. Once done, the restriction is typically lifted within 24 hours.
+Customer: Can this be done online instead of visiting a branch?
+Agent: Since your registered mobile number needs updating, a branch visit or Video-KYC session is required for identity verification per policy. I can help schedule a Video-KYC slot if that's more convenient.
+Customer: Yes, please schedule that.
+Agent: I've scheduled a Video-KYC session for 16-Jun, 3:00 PM, and sent the confirmation link to your email.
+RESOLUTION STATUS: Scheduled Video-KYC | SLA: Resolved upon completion
+
+===============================================================
+TRANSCRIPT ID: CMP-2026-10744
+DATE: 18-Jun-2026 | CHANNEL: Phone | AGENT ID: AG-2291 | REGION: North
+CATEGORY: Fixed Deposit Premature Withdrawal Charge Dispute
+===============================================================
+Customer: I broke my FD early due to a medical emergency and was charged a penalty. I think senior citizens should get some relief on this.
+Agent: I'm sorry to hear about the emergency. Let me check your FD terms. Premature withdrawal generally attracts a 1% penalty below the applicable rate, and this policy applies uniformly regardless of age, except in the case of death claims by a nominee.
+Customer: That seems unfair given the circumstances.
+Agent: I completely understand your perspective. While the standard penalty policy doesn't have a medical emergency waiver, I can submit a goodwill request to the Retail Banking Head for a partial waiver given your long relationship with the bank.
+Customer: Please do that, I've been a customer for over 10 years.
+Agent: I've submitted the goodwill waiver request, reference GWR-30456. You should hear back within 5 working days.
+RESOLUTION STATUS: Escalated as Goodwill Request | SLA: 5 working days
+
+===============================================================
+TRANSCRIPT ID: CMP-2026-10812
+DATE: 22-Jun-2026 | CHANNEL: Chat | AGENT ID: AG-1854 | REGION: West
+CATEGORY: Auto Loan Foreclosure Query
+===============================================================
+Customer: I want to foreclose my car loan. Can you tell me the exact foreclosure amount and any charges?
+Agent: Sure, let me check your loan account. Your outstanding principal is INR 3,42,000 as of today. Auto loan foreclosure after 12 months from disbursement does not attract any foreclosure charges under our current policy.
+Customer: Great, how do I proceed?
+Agent: You can visit your branch with the payoff amount, or make an online payment through net banking under the 'Loan Foreclosure' option. The NOC and RC endorsement documents will be issued within 7 working days after the payment clears.
+Customer: Perfect, I'll do it online. Thanks for the clarity.
+Agent: You're welcome! Is there anything else I can help you with?
+Customer: No, that's all.
+RESOLUTION STATUS: Resolved — Informational | SLA: N/A
+
+END OF LOG EXTRACT

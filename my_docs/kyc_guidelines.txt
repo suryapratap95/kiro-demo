@@ -1,0 +1,89 @@
+HORIZON NATIONAL BANK
+KNOW YOUR CUSTOMER (KYC) & CUSTOMER DUE DILIGENCE GUIDELINES
+Document Version: 3.5 | Effective Date: 15-Feb-2026 | Classification: Internal — Compliance Sensitive
+
+1. OBJECTIVE
+This document sets out the bank's KYC and Customer Due Diligence (CDD) requirements in line with the Reserve Bank of India's Master Direction on KYC and the Prevention of Money Laundering Act (PMLA), 2002. It applies to onboarding of individual, joint, and non-individual (business) customers across branch, digital, and video-KYC channels.
+
+2. CUSTOMER RISK CATEGORIZATION
+All customers must be categorized at onboarding as Low, Medium, or High risk based on factors including occupation, nature of business, geographic location, and expected transaction profile.
+
+2.1 Low Risk
+- Salaried individuals with verifiable, stable income from reputed employers.
+- Government employees and PSU staff.
+- Re-KYC frequency: once every 10 years.
+
+2.2 Medium Risk
+- Self-employed professionals, small business owners, trusts, and NGOs with routine transaction patterns.
+- Re-KYC frequency: once every 8 years.
+
+2.3 High Risk
+- Politically Exposed Persons (PEPs) and their family members/close associates.
+- Customers in cash-intensive businesses (jewelry, real estate, money changers).
+- Non-resident customers and customers from jurisdictions identified by FATF as high-risk.
+- Trusts, NPOs, and entities with complex or opaque ownership structures.
+- Re-KYC frequency: once every 2 years.
+
+3. INDIVIDUAL CUSTOMER — MANDATORY DOCUMENTS
+
+3.1 Officially Valid Documents (OVD) — any one for identity and address:
+- Aadhaar (with masked number accepted for physical copies; e-KYC/offline XML preferred).
+- Passport.
+- Voter ID Card.
+- Driving License.
+- NREGA Job Card signed by a state government officer.
+
+3.2 Additional Requirements
+- PAN Card or Form 60 (if PAN not available) is mandatory for all account types.
+- One recent passport-size photograph.
+- For non-resident Indians: valid passport with visa, and overseas address proof.
+
+4. NON-INDIVIDUAL CUSTOMER (BUSINESS) DOCUMENTS
+
+4.1 Proprietorship
+- Registration certificate, GST registration, or two of the following: municipal tax receipt, trade license, IEC certificate.
+- Proprietor's individual KYC documents as per Section 3.
+
+4.2 Partnership Firms
+- Registered partnership deed.
+- Firm PAN card.
+- KYC of all partners holding more than 15% ownership or control.
+
+4.3 Companies
+- Certificate of Incorporation, Memorandum & Articles of Association.
+- List of directors and their KYC documents.
+- Beneficial Ownership declaration identifying individuals holding 10% or more equity (25% for companies engaged in non-financial business) or exercising significant control.
+
+5. VIDEO-KYC (V-CIP) PROCESS REQUIREMENTS
+- Must be conducted by a bank official trained and authorized for V-CIP.
+- Live location capture (geo-tagging) is mandatory at the time of the video call.
+- The customer must display the original OVD on camera; the system captures a photograph of the document and a live photograph of the customer for liveness and face-match verification.
+- Video-KYC sessions must be recorded and retained for a minimum of 5 years or as per applicable record-retention regulation.
+- V-CIP is not permitted for high-risk customer categories, including PEPs and customers requesting Basic Savings Bank Deposit Accounts flagged for irregular activity.
+
+6. PEP (POLITICALLY EXPOSED PERSON) SCREENING
+- All new customers, and existing customers at each re-KYC cycle, must be screened against PEP databases and global sanctions lists (UN, OFAC, EU).
+- A positive match requires escalation to the Compliance Officer before account opening. PEP accounts require senior management approval and enhanced ongoing monitoring, including transaction review at least once every quarter.
+
+7. ENHANCED DUE DILIGENCE (EDD) TRIGGERS
+EDD must be applied when any of the following occur:
+- Customer classified as high risk at onboarding or during periodic review.
+- Source of funds cannot be clearly established or documented.
+- Customer is uncooperative in providing KYC updates upon request.
+- Transaction pattern is materially inconsistent with the declared occupation or business profile (e.g., a declared salaried employee with monthly credits exceeding INR 10 lakh from unrelated third parties).
+
+8. RECORD RETENTION
+- KYC records and account opening documents must be retained for a minimum of 5 years after the account is closed or the business relationship ends, in accordance with PMLA Rule 2005.
+- Transaction records must be maintained for 5 years from the date of the transaction.
+
+9. PERIODIC UPDATION (RE-KYC)
+- Customers must be notified at least 30 days in advance of a due Re-KYC date via SMS, email, and app notification.
+- Failure to complete Re-KYC within the stipulated period may result in the account being restricted to credit-only transactions until documentation is updated, in line with RBI guidelines on partial freezing.
+
+10. SUSPICIOUS TRANSACTION REPORTING (STR)
+Any transaction or pattern that raises suspicion of money laundering or terrorist financing must be reported to the Money Laundering Reporting Officer (MLRO) within 24 hours of identification, for onward filing with the Financial Intelligence Unit-India (FIU-IND), regardless of the transaction amount.
+
+11. TRAINING AND ACCOUNTABILITY
+All customer-facing staff must complete mandatory AML/KYC refresher training annually. Branch Managers are accountable for KYC compliance at their respective branches and are subject to periodic internal audit review.
+
+END OF DOCUMENT

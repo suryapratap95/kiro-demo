@@ -1,0 +1,77 @@
+HORIZON NATIONAL BANK
+LOAN POLICY MANUAL — RETAIL LENDING DIVISION
+Document Version: 4.2 | Effective Date: 01-Apr-2026 | Classification: Internal
+
+1. PURPOSE AND SCOPE
+This policy governs the origination, underwriting, and servicing of retail loan products offered by Horizon National Bank, including Home Loans, Personal Loans, Auto Loans, and Loans Against Property (LAP). It applies to all branches, digital lending channels, and third-party loan sourcing partners.
+
+2. HOME LOAN POLICY
+
+2.1 Eligibility Criteria
+- Minimum applicant age: 21 years at loan origination; maximum age at loan maturity: 65 years for salaried applicants, 70 years for self-employed applicants.
+- Minimum net monthly income: INR 25,000 for salaried applicants in metro cities; INR 20,000 in non-metro locations.
+- Minimum credit bureau score: 700 (CIBIL) or equivalent. Applications with scores between 650-699 may be considered under the Exception Approval process (see Section 6).
+- Employment stability: Minimum 2 years of continuous employment for salaried applicants (minimum 1 year with current employer); minimum 3 years of business vintage for self-employed applicants.
+
+2.2 Loan-to-Value (LTV) Ratio
+- Loans up to INR 30 lakh: Maximum LTV of 90% of property value.
+- Loans between INR 30 lakh and INR 75 lakh: Maximum LTV of 80%.
+- Loans above INR 75 lakh: Maximum LTV of 75%.
+- LTV is calculated on the lower of the agreement value or the bank-appointed valuer's assessed value.
+
+2.3 Loan Tenure
+- Maximum tenure: 30 years, subject to the applicant's age at maturity not exceeding policy limits.
+- Minimum tenure: 5 years.
+
+2.4 Interest Rate Structure
+- Home loans are offered on a floating rate basis linked to the Repo Linked Lending Rate (RLLR).
+- Current RLLR: 8.75% (subject to quarterly RBI policy review).
+- Risk-based pricing spread: 0.10% to 1.75% over RLLR depending on credit score, LTV, and loan amount slab.
+- Fixed rate option available only for loans below INR 50 lakh, with a 2-year reset clause.
+
+2.5 Processing Fees
+- 0.50% of loan amount, subject to a minimum of INR 3,000 and maximum of INR 15,000, plus applicable GST.
+- Processing fee is non-refundable once the loan is sanctioned, refundable if declined prior to sanction.
+
+3. PERSONAL LOAN POLICY
+
+3.1 Eligibility
+- Minimum net monthly income: INR 20,000 (salaried only; self-employed not eligible for unsecured personal loans under this policy).
+- Minimum credit score: 720.
+- Maximum loan amount: 24 times net monthly salary, capped at INR 25 lakh.
+
+3.2 Tenure and Pricing
+- Tenure range: 12 to 60 months.
+- Interest rate range: 10.50% to 18.00% per annum, based on internal risk grading (Grades A1 through C3).
+- Foreclosure charges: 4% of outstanding principal if foreclosed within 12 months; 2% thereafter; nil after 36 months.
+
+4. AUTO LOAN POLICY
+
+4.1 Eligibility and LTV
+- New vehicles: Maximum LTV of 90% of on-road price.
+- Used vehicles (up to 5 years old): Maximum LTV of 70% of the bank-assessed valuation.
+- Maximum tenure: 7 years for new vehicles, 5 years for used vehicles.
+
+5. LOAN AGAINST PROPERTY (LAP)
+
+5.1 Eligibility and LTV
+- Maximum LTV: 65% of property market value for residential property; 55% for commercial property.
+- Minimum property age at loan maturity: property should not exceed 40 years of age.
+- End-use: Business expansion, working capital, education, medical expenses, or debt consolidation. LAP funds cannot be used for speculative investments including equities, derivatives, or cryptocurrency.
+
+6. EXCEPTION APPROVAL PROCESS
+Applications falling outside standard eligibility (credit score 650-699, income shortfall up to 10%, or LTV breach up to 5%) may be escalated to the Regional Credit Committee (RCC) with a documented mitigant, such as a co-applicant, additional collateral, or a higher down payment. RCC approval requires sign-off from two members, one of whom must be the Regional Credit Head.
+
+7. DOCUMENTATION REQUIREMENTS
+- KYC documents as per Section 8 of the KYC Guidelines.
+- Income proof: Last 3 months' salary slips and Form 16 (salaried); last 2 years' ITR and audited financials (self-employed).
+- Property documents: Title deed, encumbrance certificate (13 years), approved building plan, and valuation report from an empanelled valuer.
+- Bank statements: Last 6 months for the primary operating account.
+
+8. LOAN REJECTION AND REPORTING
+All rejected applications must be logged in the Loan Origination System (LOS) with a specific rejection reason code. Applicants have the right to receive rejection reasons in writing within 7 working days, in accordance with the Fair Practices Code.
+
+9. REVIEW CYCLE
+This policy is reviewed annually by the Retail Credit Policy Committee, or earlier if mandated by regulatory changes from the Reserve Bank of India.
+
+END OF DOCUMENT
